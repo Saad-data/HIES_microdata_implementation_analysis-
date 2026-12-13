@@ -1,0 +1,14 @@
+design: {'psus': 2153, 'strata': 158, 'singleton_strata': 9, 'design_df': 1995, 'singleunit': 'centered'}
+focal inpatient/outpatient records 8,115; missing covariate 0; model domain 8,115
+gamma-log IRLS converged in 18 iterations; 38 parameters
+modified Park test: lambda = 2.096 (95% CI 2.022 to 2.170)
+High blood pressure / Outpatient     raw     5,868  adjusted     4,763 [    3,559,     5,966]  ratio 1.64
+Diabetes / Outpatient                raw    13,002  adjusted     9,989 [    7,389,    12,590]  ratio 1.73
+Heart disease / Outpatient           raw    15,488  adjusted    12,975 [    8,841,    17,110]  ratio 1.72
+Liver/kidney disease / Outpatient    raw     3,605  adjusted       931 [   -3,163,     5,024]  ratio 1.05
+Stroke/paralysis / Outpatient        raw    20,054  adjusted    16,705 [      500,    32,910]  ratio 1.80
+Heart disease / Inpatient            raw    44,540  adjusted    49,305 [    9,510,    89,100]  ratio 1.83
+Liver/kidney disease / Inpatient     raw    15,573  adjusted    16,475 [   -5,110,    38,059]  ratio 1.44
+Stroke/paralysis / Inpatient         raw   -31,280  adjusted   -20,668 [  -37,212,    -4,123]  ratio 0.47
+High blood pressure / Inpatient      raw     8,217  adjusted     2,941 [  -16,760,    22,642]  ratio 1.15  (descriptive only)
+Diabetes / Inpatient                 raw    24,673  adjusted    19,188 [    4,640,    33,735]  ratio 2.07  (descriptive only)

@@ -1,0 +1,5 @@
+test,estimate,ci_low,ci_high,p_value,reading
+B1 modified Park: lambda,2.0961906383541664,2.02214247790645,2.1702387988018828,,"1 Poisson, 2 gamma, 3 inverse Gaussian"
+B2 Pregibon link test: eta-hat squared,0.0056483497963746515,-0.04265014995895741,0.05394684955170671,0.8186200542999957,p > 0.05: no evidence against the log link
+B3 Pearson test: slope of residual on fitted,-0.002132752803821152,-0.23632566571013977,0.23206016010249744,0.9857524245073186,p > 0.05: residuals not related to fitted values
+"B4 modified Hosmer-Lemeshow (10 deciles), F",1.5183379986235848,,,0.12647479393474562,"F(10, 1986); p > 0.05: no systematic misfit by decile"

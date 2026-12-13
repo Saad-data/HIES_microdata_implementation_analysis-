@@ -1,0 +1,16 @@
+step,n
+Section 3D records,113077
+Kept on s3dq03 despite a member-number conflict,3
+Unmatched health records,12
+In the master analysis file,113065
+"Primary sample: inpatient or outpatient, illness recorded",95327
+"Self-medication sample, illness recorded",13931
+Unrelated to illness,3807
+Households in Section 3D,29816
+Completed households with no Section 3D row,307
+Roster households with no usual member,0
+Sex-impossible rows,24
+Hypertension under 10 or stroke under 5,33
+Records whose components exceed the stated total,0
+Complete records with a positive unallocated amount,23
+Records with a missing component field,0

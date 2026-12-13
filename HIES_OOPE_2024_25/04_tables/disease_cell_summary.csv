@@ -1,0 +1,30 @@
+disease_code,disease,primary_records,primary_people,public_outpatient,private_outpatient,public_inpatient,private_inpatient,self_medication_records
+5,Flu/fever,49353,49352,13066,35118,454,715,11078
+6,Malaria,7229,7229,2444,3851,269,665,0
+8,Chest/throat infection,6661,6661,1832,4273,160,396,1148
+13,Muscular pain,4503,4503,1544,2686,166,107,579
+29,Other illness,3585,3585,798,2219,238,330,0
+3,Diarrhoeal disorder,2681,2681,885,1667,42,87,275
+21,High blood pressure,2667,2667,814,1732,63,58,229
+19,Diabetes,2313,2313,636,1495,75,107,173
+7,Typhoid,1637,1637,339,591,55,652,0
+22,Gynaecological issue,1604,1604,576,680,124,224,0
+15,Eye/ENT,1564,1564,442,838,70,214,103
+9,Asthma,1422,1422,420,887,54,61,118
+10,Liver or kidney disease,1330,1330,377,603,104,246,0
+20,Heart disease,1276,1276,410,539,158,169,0
+16,Ulcer,1244,1244,409,745,47,43,89
+4,Pneumonia,1242,1242,52,143,21,1026,0
+17,Hepatitis,969,969,311,436,68,154,0
+14,Depression/psychological,732,732,121,274,15,322,46
+12,Stroke/paralysis,529,529,89,165,42,233,0
+26,Brain haemorrhage,504,504,137,307,27,33,0
+2,Fracture,490,490,116,183,65,126,0
+1,Road accident,440,440,75,91,82,192,14
+24,Dental care,307,307,87,180,11,29,79
+18,Tuberculosis,297,297,120,119,24,34,0
+11,Immunisable disease,263,263,111,120,15,17,0
+25,Burns,238,238,25,36,7,170,0
+28,Cancer,128,128,40,39,20,29,0
+23,Dog/snake bite,113,113,8,4,3,98,0
+27,AIDS,6,6,5,1,0,0,0

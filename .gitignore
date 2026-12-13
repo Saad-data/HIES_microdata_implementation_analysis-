@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Microdata (licensed, not for redistribution)
+*.dta
+*.sav
+*.rar
+*.zip
+
+# Unrelated / original downloads
+archive/unrelated/
+archive/original_downloads/
+
+# Vendored R packages (reinstall from CRAN)
+HIES_OOPE_2024_25/01_code/r_lib/
+
+# Python
+__pycache__/
+*.pyc

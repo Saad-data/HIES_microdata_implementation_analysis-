@@ -1,0 +1,43 @@
+{
+  "created": "2026-12-13T12:06:39Z",
+  "kind": "synthetic-or-code",
+  "seed": 20261020,
+  "rep_seeds": [
+    20261020,
+    20261120,
+    20261220,
+    20270120,
+    20270220,
+    20270320,
+    20270420,
+    20270520,
+    20270620,
+    20270720
+  ],
+  "scripts": {
+    "aipw_aggregate.py": "e003d959be68775cae8f4b1fbebcf3e237d4a3ea70183f7f88f7ca0cec1ca400",
+    "bootstrap_folds.py": "1d65a8c8c14a26b4a4c0ea3f96bf986c715ea6cf2863ef77ebd4f5a6a024cd1c",
+    "copy_rule.py": "3774122b485452bdd1e6b17ea43414cc492beb1172a225088c5f7f52e76eb094",
+    "execution_record.py": "29ae4488ad2c5fc98fdb4f491a44aa1b06e412f5e9583c92834edad5af9ea00a",
+    "household.py": "7478c1209fdca7eaa956ee05e5f9acb50c79812cb45b1f1f2e9f00214ac0f6c1",
+    "illness_rules.py": "4462209ae08de1c019e1043b00df4c942c7be664cec43174d9eae276af2b0c25",
+    "oope_config.py": "0f74eb521a085ab9a9d9824413e3444755fbb5a845e2c9e0503e0ba47f4c21ba",
+    "policy_budget.py": "aaf2c9c1f758cac980075051c4be5ee6a00239405e24ba03d630fdc19976b9a5",
+    "rq12_descriptives.py": "ab0ff8f2c79f8d01db722b7d203b786d9ef72f276077bb047289e64153bb3626",
+    "rq3_dml_gap.py": "3c465117762dedbea61f749efd9ae37efc2513f4b80883ebb09a6350f5f9baba",
+    "rq3_glm_check.py": "85f6b9f93cce49caa99c3cd3bb995e4137f0692c740cb432ed8c537b5bbae670",
+    "rq4_targeting.py": "c4575d16b6608c5bb559d0ac217ce65db956f789dfa90f7c24c891f17dff2564",
+    "rq5_illness_profiles.py": "2851bfce198fe2476886d8db3f0bf4e3bc408180fe706bd5e577733001a9ea34",
+    "rq6_benefit_simulation.py": "e5f748943d4330387b1f7d99e702ecd851a9d26d480380c9392daa599320a56b",
+    "run_premodel.py": "6253990a118af39d482b250459bd14b0270806e07d148bed29183cdfbda269cc",
+    "svy.py": "f2aa7a4735bb867978883596fa4649dc4ff269dd0e73093e71789346012f642f",
+    "validate_eval.py": "a849897b8dba972b1f77ce652ba26ae1b6a59d098080726428f26290986bd902",
+    "make_synthetic.py": "c4296a5e2004ce18d203c235604849e37bdc36b8fc70f87d30c9e9aa0646135f",
+    "monte_carlo.py": "6ad1d84251420d37f66f9530ee5124997af676fa68dcdfbb9a4ce1109d01a750",
+    "test_invariants.py": "d09fbbecd5b214225c4991e8fb60ae7f6b969b464f8a090bfb30478fc8f2144c"
+  },
+  "outputs": {
+    "monte_carlo_check.csv": "d565033a89616307007c7b2438a9d03c1592b94622618677aeae5750706ac479",
+    "monte_carlo_check.md": "b5af0be7b6cbb8d7e1420caaf59a711fb11c7dc9716738d706dd162146750402"
+  }
+}

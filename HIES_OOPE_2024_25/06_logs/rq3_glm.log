@@ -1,0 +1,20 @@
+records 113065; PSUs with no Section 3D row added as placeholders: 8
+focal inpatient/outpatient records: 8115; dropped for a missing covariate: 0; model domain: 8115
+design: 2153 PSUs, 158 strata, 9 singleton strata, df 1995; lonely PSU rule 'adjust'
+cross-check, primary-sample mean OOPE: Rs 9012.7, SE 138.0 (compare rq12_descriptives.log)
+gamma-log GLM converged: TRUE; dispersion 2.535
+three-way interaction (focal x sector x pathway), Wald F = 3.190 on 4 and 1995 df, p = 0.0127
+check: linearised coefficient SEs vs svyglm, max relative difference 2.52e-14
+modified Park test: lambda = 2.096 (95% CI 2.022 to 2.170); 1 Poisson, 2 gamma, 3 inverse Gaussian
+High blood pressure / Outpatient     raw      5868  adjusted      4763 [     3559,      5966]  ratio 1.64
+Diabetes / Outpatient                raw     13002  adjusted      9989 [     7389,     12590]  ratio 1.73
+Heart disease / Outpatient           raw     15488  adjusted     12975 [     8841,     17110]  ratio 1.72
+Liver/kidney disease / Outpatient    raw      3605  adjusted       931 [    -3163,      5024]  ratio 1.05
+Stroke/paralysis / Outpatient        raw     20054  adjusted     16705 [      500,     32910]  ratio 1.80
+Heart disease / Inpatient            raw     44540  adjusted     49305 [     9510,     89100]  ratio 1.83
+Liver/kidney disease / Inpatient     raw     15573  adjusted     16475 [    -5110,     38059]  ratio 1.44
+Stroke/paralysis / Inpatient         raw    -31280  adjusted    -20668 [   -37212,     -4123]  ratio 0.47
+High blood pressure / Inpatient      raw      8217  adjusted      2941 [   -16760,     22642]  ratio 1.15  (descriptive only)
+Diabetes / Inpatient                 raw     24673  adjusted     19188 [     4640,     33735]  ratio 2.07  (descriptive only)
+Compare gap_rs with gap_rs and gap_direct_total_model_rs in rq3_gap_cells.csv (AIPW).
+Compare with rq3_glm_check.py, which fits the same model in numpy with cell dummies.

@@ -1,0 +1,101 @@
+hhcode,s3dq03,disease,disease_name,care_path,care_name,s3dq05,provider_name,oope_total,s1aq51
+13211001143.0,51.0,29.0,Other illness,2.0,Outpatient,1.0,Private hospital,2084900.0,56.0
+26212002111.0,1.0,20.0,Heart disease,1.0,Inpatient,1.0,Private hospital,1753000.0,58.0
+22112006128.0,51.0,20.0,Heart disease,1.0,Inpatient,1.0,Private hospital,1559100.0,63.0
+22214008205.0,2.0,13.0,Muscular pain,2.0,Outpatient,4.0,Pharmacy or shop,1200000.0,10.0
+14024032056.0,1.0,28.0,Cancer,1.0,Inpatient,1.0,Private hospital,1138200.0,60.0
+24411005105.0,1.0,20.0,Heart disease,1.0,Inpatient,7.0,Government hospital,1006800.0,54.0
+14024064184.0,52.0,8.0,Chest/throat infection,2.0,Outpatient,1.0,Private hospital,985100.0,13.0
+25312002043.0,52.0,12.0,Stroke/paralysis,1.0,Inpatient,1.0,Private hospital,908000.0,22.0
+42411001528.0,1.0,1.0,Road accident,1.0,Inpatient,2.0,Private doctor clinic,907500.0,29.0
+22022002046.0,3.0,20.0,Heart disease,1.0,Inpatient,1.0,Private hospital,875800.0,53.0
+14114004105.0,1.0,20.0,Heart disease,1.0,Inpatient,7.0,Government hospital,871000.0,52.0
+26113015111.0,1.0,13.0,Muscular pain,1.0,Inpatient,1.0,Private hospital,838000.0,60.0
+41111017271.0,51.0,14.0,Depression/psychological,2.0,Outpatient,1.0,Private hospital,805500.0,42.0
+24022030187.0,2.0,5.0,Flu/fever,2.0,Outpatient,1.0,Private hospital,800000.0,29.0
+41021029028.0,4.0,20.0,Heart disease,1.0,Inpatient,1.0,Private hospital,795800.0,29.0
+12412006044.0,51.0,26.0,Brain haemorrhage,1.0,Inpatient,7.0,Government hospital,789700.0,32.0
+14021013085.0,51.0,28.0,Cancer,1.0,Inpatient,6.0,Other private,722600.0,47.0
+22111017120.0,1.0,4.0,Pneumonia,1.0,Inpatient,1.0,Private hospital,700000.0,73.0
+22311001345.0,3.0,20.0,Heart disease,1.0,Inpatient,7.0,Government hospital,700000.0,55.0
+41022002158.0,1.0,28.0,Cancer,1.0,Inpatient,1.0,Private hospital,700000.0,35.0
+33112010217.0,51.0,,,3.0,Unrelated to illness,3.0,"Homeopath, hakeem, herbalist, or dai",684900.0,24.0
+23413011055.0,1.0,19.0,Diabetes,2.0,Outpatient,2.0,Private doctor clinic,676400.0,76.0
+48213007036.0,52.0,28.0,Cancer,2.0,Outpatient,7.0,Government hospital,675000.0,60.0
+26022002139.0,4.0,10.0,Liver or kidney disease,1.0,Inpatient,1.0,Private hospital,670800.0,17.0
+41212010121.0,51.0,20.0,Heart disease,1.0,Inpatient,1.0,Private hospital,664300.0,45.0
+35022098002.0,1.0,6.0,Malaria,2.0,Outpatient,2.0,Private doctor clinic,655200.0,40.0
+26311005057.0,53.0,12.0,Stroke/paralysis,2.0,Outpatient,4.0,Pharmacy or shop,648300.0,13.0
+11413003187.0,55.0,15.0,Eye/ENT,1.0,Inpatient,1.0,Private hospital,645600.0,1.0
+14021013085.0,3.0,8.0,Chest/throat infection,2.0,Outpatient,7.0,Government hospital,640900.0,18.0
+13211001143.0,1.0,8.0,Chest/throat infection,2.0,Outpatient,4.0,Pharmacy or shop,617600.0,65.0
+17024004019.0,52.0,22.0,Gynaecological issue,1.0,Inpatient,1.0,Private hospital,600000.0,22.0
+21114012121.0,55.0,28.0,Cancer,1.0,Inpatient,1.0,Private hospital,600000.0,25.0
+21411001205.0,51.0,21.0,High blood pressure,1.0,Inpatient,1.0,Private hospital,600000.0,50.0
+22023015028.0,2.0,5.0,Flu/fever,4.0,Self-medication,4.0,Pharmacy or shop,600000.0,26.0
+23314012071.0,2.0,10.0,Liver or kidney disease,1.0,Inpatient,1.0,Private hospital,600000.0,60.0
+12024020010.0,51.0,28.0,Cancer,2.0,Outpatient,1.0,Private hospital,599508.0,46.0
+22411005238.0,51.0,10.0,Liver or kidney disease,1.0,Inpatient,11.0,Military hospital,580000.0,32.0
+11413003187.0,51.0,6.0,Malaria,2.0,Outpatient,7.0,Government hospital,569600.0,47.0
+36113011033.0,1.0,25.0,Burns,1.0,Inpatient,1.0,Private hospital,568500.0,54.0
+14021013085.0,4.0,5.0,Flu/fever,2.0,Outpatient,4.0,Pharmacy or shop,564100.0,15.0
+21024020055.0,3.0,20.0,Heart disease,1.0,Inpatient,1.0,Private hospital,557000.0,10.0
+24412010140.0,51.0,12.0,Stroke/paralysis,1.0,Inpatient,1.0,Private hospital,554600.0,65.0
+23311005214.0,51.0,22.0,Gynaecological issue,1.0,Inpatient,1.0,Private hospital,554000.0,26.0
+41311005442.0,2.0,20.0,Heart disease,1.0,Inpatient,7.0,Government hospital,549900.0,64.0
+24022034151.0,51.0,15.0,Eye/ENT,1.0,Inpatient,1.0,Private hospital,544300.0,45.0
+35214004065.0,51.0,20.0,Heart disease,1.0,Inpatient,1.0,Private hospital,535000.0,58.0
+22114020183.0,1.0,29.0,Other illness,1.0,Inpatient,1.0,Private hospital,500000.0,49.0
+23112018086.0,51.0,28.0,Cancer,1.0,Inpatient,7.0,Government hospital,500000.0,52.0
+24024032070.0,1.0,19.0,Diabetes,2.0,Outpatient,2.0,Private doctor clinic,500000.0,65.0
+29021005043.0,51.0,22.0,Gynaecological issue,1.0,Inpatient,1.0,Private hospital,500000.0,46.0
+25213015306.0,1.0,10.0,Liver or kidney disease,1.0,Inpatient,1.0,Private hospital,466800.0,38.0
+12211009038.0,51.0,26.0,Brain haemorrhage,1.0,Inpatient,7.0,Government hospital,461000.0,43.0
+23312014145.0,51.0,29.0,Other illness,2.0,Outpatient,11.0,Military hospital,461000.0,27.0
+24114008119.0,1.0,17.0,Hepatitis,2.0,Outpatient,2.0,Private doctor clinic,450000.0,60.0
+24311001203.0,1.0,9.0,Asthma,2.0,Outpatient,2.0,Private doctor clinic,450000.0,68.0
+14021013085.0,1.0,5.0,Flu/fever,2.0,Outpatient,7.0,Government hospital,444800.0,54.0
+23114004005.0,51.0,20.0,Heart disease,2.0,Outpatient,2.0,Private doctor clinic,439000.0,60.0
+24611009057.0,1.0,15.0,Eye/ENT,1.0,Inpatient,1.0,Private hospital,433000.0,63.0
+29023003041.0,1.0,17.0,Hepatitis,1.0,Inpatient,7.0,Government hospital,430700.0,35.0
+14024032056.0,51.0,19.0,Diabetes,2.0,Outpatient,7.0,Government hospital,426800.0,52.0
+22021013002.0,1.0,20.0,Heart disease,1.0,Inpatient,1.0,Private hospital,426500.0,51.0
+41114016334.0,1.0,20.0,Heart disease,1.0,Inpatient,1.0,Private hospital,426000.0,22.0
+29024016020.0,51.0,22.0,Gynaecological issue,2.0,Outpatient,2.0,Private doctor clinic,425000.0,45.0
+35024040185.0,51.0,13.0,Muscular pain,2.0,Outpatient,2.0,Private doctor clinic,425000.0,60.0
+33112010217.0,54.0,6.0,Malaria,1.0,Inpatient,7.0,Government hospital,424300.0,3.0
+24024004112.0,1.0,19.0,Diabetes,1.0,Inpatient,1.0,Private hospital,424000.0,68.0
+14021013085.0,2.0,5.0,Flu/fever,2.0,Outpatient,4.0,Pharmacy or shop,410300.0,18.0
+24114008068.0,51.0,,,3.0,Unrelated to illness,1.0,Private hospital,410000.0,38.0
+23312010193.0,1.0,29.0,Other illness,1.0,Inpatient,1.0,Private hospital,401300.0,75.0
+32112006168.0,52.0,4.0,Pneumonia,1.0,Inpatient,2.0,Private doctor clinic,400000.0,8.0
+42412002160.0,3.0,10.0,Liver or kidney disease,1.0,Inpatient,1.0,Private hospital,400000.0,38.0
+24411005011.0,2.0,29.0,Other illness,2.0,Outpatient,2.0,Private doctor clinic,385700.0,18.0
+25022062010.0,51.0,19.0,Diabetes,2.0,Outpatient,1.0,Private hospital,384600.0,64.0
+25024012183.0,1.0,20.0,Heart disease,1.0,Inpatient,1.0,Private hospital,374100.0,67.0
+29023015136.0,1.0,10.0,Liver or kidney disease,1.0,Inpatient,1.0,Private hospital,367600.0,65.0
+35022086046.0,51.0,11.0,Immunisable disease,2.0,Outpatient,2.0,Private doctor clinic,365000.0,74.0
+24023003100.0,3.0,26.0,Brain haemorrhage,1.0,Inpatient,1.0,Private hospital,363000.0,13.0
+21214004032.0,51.0,13.0,Muscular pain,2.0,Outpatient,2.0,Private doctor clinic,360000.0,42.0
+22411009128.0,51.0,9.0,Asthma,2.0,Outpatient,5.0,Private laboratory,360000.0,59.0
+23022018292.0,51.0,28.0,Cancer,1.0,Inpatient,2.0,Private doctor clinic,359000.0,55.0
+36211009257.0,1.0,28.0,Cancer,1.0,Inpatient,1.0,Private hospital,355000.0,65.0
+33112010217.0,1.0,6.0,Malaria,2.0,Outpatient,2.0,Private doctor clinic,353900.0,26.0
+61113003073.0,3.0,10.0,Liver or kidney disease,1.0,Inpatient,1.0,Private hospital,352102.0,15.0
+35023023137.0,1.0,20.0,Heart disease,1.0,Inpatient,1.0,Private hospital,350000.0,47.0
+23113027024.0,1.0,29.0,Other illness,1.0,Inpatient,1.0,Private hospital,347500.0,35.0
+29022018158.0,51.0,7.0,Typhoid,1.0,Inpatient,1.0,Private hospital,342600.0,32.0
+22024024020.0,1.0,10.0,Liver or kidney disease,1.0,Inpatient,1.0,Private hospital,341500.0,74.0
+41021001170.0,1.0,5.0,Flu/fever,2.0,Outpatient,7.0,Government hospital,340000.0,48.0
+14022026010.0,54.0,29.0,Other illness,1.0,Inpatient,7.0,Government hospital,335100.0,2.0
+22313007193.0,52.0,29.0,Other illness,1.0,Inpatient,2.0,Private doctor clinic,330900.0,0.0
+26313011080.0,53.0,29.0,Other illness,1.0,Inpatient,2.0,Private doctor clinic,330100.0,11.0
+29213019101.0,2.0,2.0,Fracture,1.0,Inpatient,7.0,Government hospital,330100.0,11.0
+24413007051.0,51.0,2.0,Fracture,1.0,Inpatient,2.0,Private doctor clinic,328000.0,33.0
+22414004019.0,3.0,10.0,Liver or kidney disease,1.0,Inpatient,1.0,Private hospital,325600.0,34.0
+23022018086.0,4.0,2.0,Fracture,1.0,Inpatient,1.0,Private hospital,325000.0,22.0
+25214008124.0,54.0,29.0,Other illness,1.0,Inpatient,2.0,Private doctor clinic,321600.0,16.0
+35022046045.0,51.0,21.0,High blood pressure,2.0,Outpatient,1.0,Private hospital,317000.0,54.0
+31024004087.0,1.0,10.0,Liver or kidney disease,2.0,Outpatient,2.0,Private doctor clinic,316000.0,86.0
+22113011145.0,4.0,18.0,Tuberculosis,2.0,Outpatient,1.0,Private hospital,313100.0,82.0
+25024012096.0,52.0,29.0,Other illness,1.0,Inpatient,2.0,Private doctor clinic,312800.0,19.0

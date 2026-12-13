@@ -1,0 +1,328 @@
+=== INVENTORY ===
+health: 113,077 rows, 26 columns
+roster: 184,564 rows, 20 columns
+balance: 30,123 rows, 49 columns
+section_info: 30,123 rows, 9 columns
+weight: 2,153 rows, 2 columns
+education: 170,901 rows, 20 columns
+s3dq04 within 1-4 when non-missing: True
+s3dq04
+1     9018
+2    86319
+3     3808
+4    13932
+
+s3dq05 within 1-15 when non-missing: True
+s3dq05
+1     10141
+2     48900
+3      2645
+4     22134
+5        92
+6       388
+7     22862
+8      5237
+9        18
+10       28
+11      313
+12      151
+13        2
+14      160
+15        6
+
+s3dq06 within 1-29 when non-missing: True
+s3dq06
+1.0       456
+2.0       490
+3.0      2956
+4.0      1242
+5.0     60435
+6.0      7231
+7.0      1638
+8.0      7809
+9.0      1540
+10.0     1330
+11.0      263
+12.0      529
+13.0     5082
+14.0      778
+15.0     1668
+16.0     1333
+17.0      969
+18.0      297
+19.0     2486
+20.0     1276
+21.0     2897
+22.0     1604
+23.0      113
+24.0      386
+25.0      238
+26.0      504
+27.0        6
+28.0      128
+29.0     3585
+NaN      3808
+
+cost components
+           count         mean   min     50%        max
+s3dq08  113034.0   283.019950   0.0     0.0    85000.0
+s3dq09  113077.0     7.343934   0.0     0.0    22500.0
+s3dq10  113076.0   960.920814   0.0     0.0    86200.0
+s3dq11  113077.0  6262.863040   0.0  2500.0  2084500.0
+s3dq12  113077.0    38.853675   0.0     0.0   200000.0
+s3dq13  113077.0    51.785226   0.0     0.0   475000.0
+s3dq14  113077.0   406.743493   0.0     0.0   350002.0
+s3dq15  113077.0    51.898264   0.0     0.0   241500.0
+s3dq16  113077.0   198.510749   0.0     0.0  1000000.0
+s3dq17  113077.0    48.145175   0.0     0.0   200000.0
+s3dq18  113077.0   128.696163   0.0     0.0   500000.0
+s3dq19  113077.0  8476.099163  10.0  3400.0  2084900.0
+health rows with a blank person id: 2
+extra rows on a non-missing household-person id: 2
+duplicate non-missing household-person-illness-provider-pathway rows: 0
+person-disease-provider keys with more than one care type: 0
+=== PBS PROCESSING CODE ===
+prcode length counts
+prcode
+8    184564
+region mismatches against position IV: 0
+quarter mismatches against position V: 0
+strata: 158
+PSUs: 2153
+singleton strata: 9
+stratum derivation accepted: True
+households where hhcode equals prcode*100 + hhno: 0
+households where hhcode equals prcode*1000 + hhno: 30123
+ICT households (processing code starts with 6): 212
+duplicate roster hhcode-idc: 0
+roster to household-size merge
+_merge
+both          184564
+left_only          0
+right_only         0
+=== HEALTH TO ROSTER ===
+_merge
+both          113065
+right_only     71501
+left_only         12
+link_problem
+person_id_not_on_roster              8
+person_id_disagrees_not_on_roster    2
+blank_person_id                      2
+member-number conflicts kept on s3dq03: 3
+sex-specific conflicts: 2
+sex-specific conflicts where s3dq03 is the woman and memno is the man: 2
+sex-specific conflicts where memno is the woman and s3dq03 is the man: 0
+unmatched health records: 12
+roster persons without a Section 3D record: 71,501
+geography mismatches on matched records, prcode: 0
+geography mismatches on matched records, province: 0
+geography mismatches on matched records, region: 0
+=== OVERLAPPING HOUSEHOLD IDENTIFIERS ===
+balance prcode mismatches: 0
+balance province mismatches: 0
+balance region mismatches: 0
+section_info prcode mismatches: 0
+section_info province mismatches: 0
+section_info region mismatches: 0
+=== HEALTH TO BALANCE SHEET ===
+_merge
+both          113065
+left_only          0
+right_only         0
+=== HEALTH TO SECTION INFO ===
+_merge
+both          113065
+left_only          0
+right_only         0
+=== BLANK COMPONENTS ===
+rows with some but not all components blank: 44
+of which HE19 equals the filled components: 44
+share reconciling: 1.0
+rows with every component blank: 0
+blanks treated as zero: True
+=== COMPONENT RECONCILIATION ===
+records with any missing component field: 0
+fully itemized (complete components and reconciled total)
+fully_itemized
+1.0    113042
+0.0        23
+complete records with a positive unallocated amount
+has_unallocated
+0.0    113042
+1.0        23
+complete records whose components exceed the stated total
+inconsistent_total
+0.0    113065
+count    113065.000000
+mean         37.438774
+std        3100.865439
+min           0.000000
+25%           0.000000
+50%           0.000000
+75%           0.000000
+max      542250.000000
+=== WEIGHT FILE VERSUS ROSTER ===
+_merge
+both          2153
+left_only        0
+right_only       0
+PSUs whose roster weight differs from weight.dta: 0
+=== BALANCE SHEET CONSUMPTION PARTS (households) ===
+sum_v1_1000_a: nonmissing 30,072  median 139,230  mean 177,824
+sum_v1_2000_b: nonmissing 30,108  median 144,000  mean 169,125
+sum_v1_4000_c: nonmissing 28,708  median 67,200  mean 94,096
+sum_v1_5000_d: nonmissing 30,112  median 199,900  mean 301,964
+z: nonmissing 30,123  median 571,230  mean 738,094
+x: nonmissing 27,752  median 504,000  mean 706,185
+households excluded from the paid-consumption test because z or usual household size is not positive: 0
+=== OFFICIAL CONSUMPTION QUINTILES ===
+denominator: annual z / 12 / usual members
+candidate_paid_quintile
+1    10200
+2     5665
+3     4945
+4     4687
+5     4626
+denominator: annual z / 12 / all listed persons
+paid_quintile_all_listed
+1    10269
+2     5673
+3     4922
+4     4666
+5     4593
+=== SECTION 6 CONSUMPTION GATE ===
+households whose paid part-total rebuild differs from z by more than Rs 1: 12763
+=== PART-BY-PART PAID COMPARISON ===
+part A: paired 30063, exact 28760, Section 6 higher 0, Section 6 lower 1303, median gap 0, sum ratio 1.0000
+part B: paired 30099, exact 29875, Section 6 higher 0, Section 6 lower 224, median gap 0, sum ratio 1.0000
+part C: paired 28694, exact 28686, Section 6 higher 0, Section 6 lower 8, median gap 0, sum ratio 1.0000
+part D: paired 30097, exact 18373, Section 6 higher 2060, Section 6 lower 9664, median gap 0, sum ratio 0.9577
+part E: paired 9183, exact 9178, Section 6 higher 0, Section 6 lower 5, median gap 0, sum ratio 1.0000
+households whose z gap equals the part D gap: 28655
+paid_z_usual_members
+Q1: published 5498, observed 10200, difference 4702
+Q2: published 5560, observed 5665, difference 105
+Q3: published 5870, observed 4945, difference -925
+Q4: published 6239, observed 4687, difference -1552
+Q5: published 6956, observed 4626, difference -2330
+paid_z_usual_members within 1 percent of every published count: False
+section6_paid_and_unpaid_usual_members
+Q1: published 5498, observed 5595, difference 97
+Q2: published 5560, observed 5597, difference 37
+Q3: published 5870, observed 5876, difference 6
+Q4: published 6239, observed 6202, difference -37
+Q5: published 6956, observed 6853, difference -103
+section6_paid_and_unpaid_usual_members within 1 percent of every published count: False
+section6_paid_and_unpaid_all_listed
+Q1: published 5498, observed 5649, difference 151
+Q2: published 5560, observed 5607, difference 47
+Q3: published 5870, observed 5900, difference 30
+Q4: published 6239, observed 6163, difference -76
+Q5: published 6956, observed 6804, difference -152
+section6_paid_and_unpaid_all_listed within 1 percent of every published count: False
+section6_plus_durables_usual_members
+Q1: published 5498, observed 5365, difference -133
+Q2: published 5560, observed 5489, difference -71
+Q3: published 5870, observed 5839, difference -31
+Q4: published 6239, observed 6254, difference 15
+Q5: published 6956, observed 7176, difference 220
+section6_plus_durables_usual_members within 1 percent of every published count: False
+section6_plus_durables_all_listed
+Q1: published 5498, observed 5419, difference -79
+Q2: published 5560, observed 5499, difference -61
+Q3: published 5870, observed 5863, difference -7
+Q4: published 6239, observed 6217, difference -22
+Q5: published 6956, observed 7125, difference 169
+section6_plus_durables_all_listed within 1 percent of every published count: False
+a consumption measure reproduces the published household counts: False
+no quintile is written onto the master analysis file
+author-constructed population quintile of per-capita non-health consumption
+cons_q_nonhealth
+1.0    5469
+2.0    5596
+3.0    5904
+4.0    6204
+5.0    6950
+primary-sample people: 95,326
+of whom found in the education file: 88,165
+=== SKIP LOGIC AND PLAUSIBILITY ===
+illness pathway with a blank illness: 0
+unrelated-to-illness rows with an illness code: 0
+illness rows with an unrelated-visit reason: 0
+inpatient or outpatient rows with a blank provider: 0
+inpatient rows at a pharmacy, lady health visitor, or lady health worker
+s3dq05
+4     381
+10      2
+rows from households with HE01 = 2 and an illness pathway: 0
+sex-impossible rows in the master: 24
+age rows kept for inspection: 33
+
+=== STROKE INPATIENT DESIGN DISPERSION ===
+ disease_code          disease  provider_sector_code provider_sector  care_path_code care_path  records  people  households  psus  strata  weighted_records  weighted_mean_oope  unweighted_median_oope
+         12.0 Stroke/paralysis                   0.0          Public             1.0 Inpatient       42      42          41    40      29      53574.597656        51018.534954                 30500.0
+         12.0 Stroke/paralysis                   1.0         Private             1.0 Inpatient      233     233         113    73      35     302305.062500        19738.192065                  6000.0
+
+=== PRIMARY SAMPLE BY DISEASE (records) ===
+ disease_code                  disease  primary_records  primary_people  public_outpatient  private_outpatient  public_inpatient  private_inpatient  self_medication_records
+            5                Flu/fever            49353           49352              13066               35118               454                715                    11078
+            6                  Malaria             7229            7229               2444                3851               269                665                        0
+            8   Chest/throat infection             6661            6661               1832                4273               160                396                     1148
+           13            Muscular pain             4503            4503               1544                2686               166                107                      579
+           29            Other illness             3585            3585                798                2219               238                330                        0
+            3      Diarrhoeal disorder             2681            2681                885                1667                42                 87                      275
+           21      High blood pressure             2667            2667                814                1732                63                 58                      229
+           19                 Diabetes             2313            2313                636                1495                75                107                      173
+            7                  Typhoid             1637            1637                339                 591                55                652                        0
+           22     Gynaecological issue             1604            1604                576                 680               124                224                        0
+           15                  Eye/ENT             1564            1564                442                 838                70                214                      103
+            9                   Asthma             1422            1422                420                 887                54                 61                      118
+           10  Liver or kidney disease             1330            1330                377                 603               104                246                        0
+           20            Heart disease             1276            1276                410                 539               158                169                        0
+           16                    Ulcer             1244            1244                409                 745                47                 43                       89
+            4                Pneumonia             1242            1242                 52                 143                21               1026                        0
+           17                Hepatitis              969             969                311                 436                68                154                        0
+           14 Depression/psychological              732             732                121                 274                15                322                       46
+           12         Stroke/paralysis              529             529                 89                 165                42                233                        0
+           26        Brain haemorrhage              504             504                137                 307                27                 33                        0
+            2                 Fracture              490             490                116                 183                65                126                        0
+            1            Road accident              440             440                 75                  91                82                192                       14
+           24              Dental care              307             307                 87                 180                11                 29                       79
+           18             Tuberculosis              297             297                120                 119                24                 34                        0
+           11      Immunisable disease              263             263                111                 120                15                 17                        0
+           25                    Burns              238             238                 25                  36                 7                170                        0
+           28                   Cancer              128             128                 40                  39                20                 29                        0
+           23           Dog/snake bite              113             113                  8                   4                 3                 98                        0
+           27                     AIDS                6               6                  5                   1                 0                  0                        0
+
+master rows 113,065
+wrote derived/master_health.dta and the cell-size tables
+=== RECORDS PER PERSON ===
+1    113061
+2         2
+ino value counts: {1.0: 113027, 2.0: 38}
+people with diabetes or hypertension: 5382
+of whom have more than one distinct illness on the file: 0
+of whom also have a flu or fever row: 0
+person-disease-provider keys with two care types: 0
+=== SEX-IMPOSSIBLE ROWS ===
+n 24
+relation to head
+s1aq02
+1.0     2
+3.0    15
+4.0     7
+reason code s3dq07
+s3dq07
+1.0     8
+6.0     6
+NaN    10
+age median 4.0  under 18 21
+=== INPATIENT PHARMACY OR COMMUNITY WORKER ===
+outlet_spend_class
+1.0     15
+2.0    125
+3.0    243
+=== DESIGN-BASED MEAN, PRIMARY SAMPLE ===
+weighted mean Rs 9,012.7; centred-singleton SE Rs 138.0; PSUs 2145; strata 158; singletons 9; design df 1987

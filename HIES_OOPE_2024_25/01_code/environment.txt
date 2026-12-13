@@ -1,0 +1,15 @@
+python: 3.9.6
+python_build: CPython 3.9.6
+os: macOS-26.5-arm64-arm-64bit
+machine: arm64
+numpy: 2.0.2
+scipy: 1.13.1
+pandas: 2.3.3
+sklearn: 1.6.1
+r: R version 4.2.3 (2023-03-15) -- "Shortstop Beagle"
+seed: 20261020
+rep_seeds: 20261020,20261120,20261220,20270120,20270220,20270320,20270420,20270520,20270620,20270720
+n_boot_fixed: 1000
+n_boot_refit: 200
+propensity_clip: 0.02,0.98
+note: package versions on this machine. Not a real-data run by itself.
